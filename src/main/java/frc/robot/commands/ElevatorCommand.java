@@ -8,7 +8,7 @@ import frc.robot.Constants;
 private final ElevatorSubsystem m_elevatorMotorOne;
     private final XboxController m_Controller;
 
-    public IntakeCommand(IntakeSubsystem elevator,XboxController controller) {
+    public ElevatorCommand(ElevatorSubsystem elevator, XboxController controller) {
         m_elevatorMotorOne = elevator;
         m_Controller = controller;
         addRequirements(elevator);
